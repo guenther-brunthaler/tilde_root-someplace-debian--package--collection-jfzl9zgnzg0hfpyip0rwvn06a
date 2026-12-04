@@ -131,7 +131,7 @@ libav-700b4c9a15549ebc17484a5b:1.5:deps:frei0r-plugins-dev,libavresample-dev,lib
 libreoffice-146196d925b634d9be1a263f:1.5:bundle:cups-bsd,default-jre|jre,fonts-crosextra-caladea,fonts-crosextra-carlito,fonts-dejavu,fonts-liberation,fonts-liberation-sans-narrow,fonts-liberation2,fonts-linuxlibertine,fonts-noto-core,fonts-noto-extra,fonts-noto-mono,fonts-noto-ui-core,fonts-sil-gentium-basic,ghostscript,gnupg,gpa|without-gpa-d41d8cd98f00b204e9800998,gstreamer1.0-libav,gstreamer1.0-plugins-bad,gstreamer1.0-plugins-base,gstreamer1.0-plugins-good,gstreamer1.0-plugins-ugly,hunspell-de-at,hunspell-de-de,hunspell-en-us,hyphen-de,hyphen-en-us,imagemagick-dc2394056880d05018465d41,libreoffice,libreoffice-gtk3,libreoffice-help-de,libreoffice-l10n-de,libreoffice-librelogo,libreoffice-nlpsolver|without-libreoffice-nlpsolver-d41d8cd98f00b204e9800998,libreoffice-report-builder|without-libreoffice-report-builder-d41d8cd98f00b204e9800998,libreoffice-script-provider-python,libreoffice-sdbc-firebird,libreoffice-sdbc-postgresql,libsane1,mythes-de,mythes-en-us,openclipart-libreoffice,pstoedit,python3-access2base,unixodbc
 lightning-0244c1a23c5bba1af099f5f8:1.1:bundle:lightning-l10n-de,thunderbird-90a4a6d4ad682ea8f467ff60,webext-dav4tbsync,xul-ext-timeline
 lighttpd-b6af30ddcec7ed152a733af0:1.2:bundle:lighttpd,lighttpd-doc,lighttpd-mod-authn-pam,lighttpd-mod-authn-sasl,lighttpd-mod-deflate,lighttpd-mod-magnet,lighttpd-mod-openssl,lighttpd-mod-webdav,lighttpd-modules-lua,memcached
-llama-cpp-431fd48d919935ebcd7811c5:1.4:deps:bash,build-essential,c++-compiler,cmake,cpuinfo,glslang-tools,jq,libvulkan-dev,mesa-vulkan-drivers,ninja-build,vulkan-tools
+llama-cpp-431fd48d919935ebcd7811c5:1.6:deps:bash,build-essential,c++-compiler,cmake,cpuinfo,glslang-tools,glslc,jq,libvulkan-dev,mesa-vulkan-drivers,ninja-build,spirv-headers,vulkan-tools
 llvm-build-86f527e5032849b4e50e832e:1.0:deps:cmake,doxygen,ninja-build,python3-sphinx,python3-sphinx-rtd-theme,sphinx-doc
 lsh-build-ca7f15fb653a67750436b9ab:1.0:deps:automake,debhelper,dh-autoreconf,dpkg-dev,libgmp-dev,libkrb5-dev,liboop-dev,libpam0g-dev,libreadline-dev,libwrap0-dev,libxau-dev,m4,nettle-bin,nettle-dev,texinfo,zlib1g-dev
 lua-bba6f4557b8d0d842d1e7599:1.0:bundle:lua-any,lua-cliargs,lua-dbi-sqlite3,lua-doc,lua-expat,lua-lpeg,lua-socket,lua-sql-sqlite3,lua5.3
@@ -251,7 +251,7 @@ xdg-menugen-build-ad021b10876b80e560d4ec81:1.0:bundle:libmenu-cache-dev
 xdgmenumaker-7acf2b30019a0f1dc1257259:1.2:deps:python3-gi,python3-pil,python3-xdg,txt2tags
 xfe-451d1151efb099b4a85b8bd9:1.0:bundle:wm-icons,xfe-i18n
 xgas-639156a60a7b60f23dbd29dd:1.0:deps:cpp,libice-dev,libsm-dev,libx11-dev,libxaw7-dev,libxext-dev,libxmu-dev,xutils-dev
-yacas-aecf4ce0db4e2bbef98da1a4:1.0:bundle:yacas,yacas-build-deps,yacas-doc
+yacas-aecf4ce0db4e2bbef98da1a4:1.1:bundle:yacas,yacas-doc
 youtube-dl-e08cb560fa0fac340ce6e958:1.0:deps:python3-pip
 zim-489de24138ef0b5138ff7ab8:1.1:bundle:ditaa,dvipng,gir1.2-gtksource-3.0,gir1.2-gtkspell3-3.0,git,zim
 zulucrypt-f3eaa4f6b65e8b9d05a60d8b:1.0:bundle:zulucrypt-cli,zulucrypt-gui,zulumount-cli,zulumount-gui,zulupolkit,zulusafe-cli
